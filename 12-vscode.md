@@ -1,10 +1,6 @@
 ---
-layout: page
+layout: redirect
 title: Visual Studio Code
 permalink: vscode.html
+redirect_to: https://cours-web.ch/vscode/
 ---
-
-Le support pour Visual Studio Code a désormais une page dédiée: 
-
-[https://cours-web.ch/vscode/](https://cours-web.ch/vscode/)
-
