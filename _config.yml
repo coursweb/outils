@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Outils
 description: Les outils de la programmation web.
 lang: fr-FR
+version: 1.1
 # Chapters : top navigation
 chapters:
  - title: Cours-web
